@@ -1,0 +1,7 @@
+flask
+flask-cors
+requests
+pandas
+openpyxl
+beautifulsoup4
+apscheduler
